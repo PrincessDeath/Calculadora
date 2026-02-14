@@ -18,4 +18,4 @@ O que eu aprendi:
 
 Como executar o projeto: 
 1. Baixe ou copie esse repositório
-2. 2. Abra o arquivo 'index.html' no navegador
+2. Abra o arquivo 'index.html' no navegador
